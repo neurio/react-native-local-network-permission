@@ -7,11 +7,12 @@ const workspaceRoot = path.resolve(projectRoot, '..');
 
 const config = getDefaultConfig(projectRoot);
 
-// Block the parent's copies of react / react-native so the example always uses its own.
+// Block the parent's copies of react, react-native and expo-modules-core so the example always uses its own.
 config.resolver.blockList = [
   ...Array.from(config.resolver.blockList ?? []),
   new RegExp(path.resolve(workspaceRoot, 'node_modules', 'react') + '/.*'),
   new RegExp(path.resolve(workspaceRoot, 'node_modules', 'react-native') + '/.*'),
+  new RegExp(path.resolve(workspaceRoot, 'node_modules', 'expo-modules-core') + '/.*'),
 ];
 
 config.resolver.nodeModulesPaths = [
