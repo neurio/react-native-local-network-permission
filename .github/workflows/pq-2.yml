@@ -1,9 +1,9 @@
 # release-automation: v6
 # Shared with the other library repos. Keep this file identical in all of them.
-name: pt-2-pr-title-copy
+name: pq-2-pr-title-on-push
 on:
-  pull_request_target:
-    types: [opened, edited, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [tmp/actions-probe-head]
 permissions:
   pull-requests: read
 jobs:
