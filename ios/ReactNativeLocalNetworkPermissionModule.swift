@@ -20,6 +20,6 @@ public final class ReactNativeLocalNetworkPermissionModule: Module {
                 // if iOS is lower than 14.0, no local network permission is needed and we always return true
                 promise.resolve(true)
             }
-        }
+        }.runOnQueue(.main)
     }
 }
