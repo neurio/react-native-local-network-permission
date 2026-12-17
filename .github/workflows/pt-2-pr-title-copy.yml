@@ -1,6 +1,6 @@
 # release-automation: v6
 # Shared with the other library repos. Keep this file identical in all of them.
-name: PR title
+name: pt-2-pr-title-copy
 on:
   pull_request_target:
     types: [opened, edited, synchronize, reopened, labeled, unlabeled]
