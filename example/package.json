@@ -10,14 +10,14 @@
     "prebuild": "expo prebuild --clean"
   },
   "dependencies": {
-    "expo": "~56.0.8",
-    "react": "19.2.3",
-    "react-native": "0.85.3"
+    "expo": "~58.1.4",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
-    "@types/react": "~19.2.0",
-    "typescript": "~5.9.2"
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
   },
   "private": true,
   "expo": {
