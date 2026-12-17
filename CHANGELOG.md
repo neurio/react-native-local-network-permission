@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.1](https://github.com/neurio/react-native-local-network-permission/compare/v1.3.0...v1.3.1) (2026-12-17)
+
+### Bug Fixes
+
+* **ios:** use NetService on the main thread in check() (IA-8018) ([#15](https://github.com/neurio/react-native-local-network-permission/issues/15)) ([5a37723](https://github.com/neurio/react-native-local-network-permission/commit/5a377231b041107086c02911bc7773a05087496c))
+
 # [1.3.0](https://github.com/neurio/react-native-local-network-permission/compare/v1.2.0...v1.3.0) (2026-06-01)
 
 
