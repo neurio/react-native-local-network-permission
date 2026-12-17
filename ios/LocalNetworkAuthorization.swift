@@ -36,9 +36,9 @@ public class LocalNetworkAuthorization: NSObject {
         self.netService?.delegate = self
         
         self.browser?.start(queue: .main)
-        self.netService?.publish()
         // the netService needs to be scheduled on a run loop, in this case the main runloop
         self.netService?.schedule(in: .main, forMode: .common)
+        self.netService?.publish()
     }
     
     private func reset() {
