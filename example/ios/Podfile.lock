@@ -2217,7 +2217,7 @@ SPEC CHECKSUMS:
   ReactCodegen: 3a270517fbd7d48dde6de23c0db7d61d2e2e516f
   ReactCommon: e82bb452445a5cd69894437db86bfa6730ea1e0a
   ReactNativeDependencies: fdca3950d3fa317e8fc97d7690e9385aacd44720
-  ReactNativeLocalNetworkPermission: f2a9205615d700d9bd5f08b48a95c0b3eed43178
+  ReactNativeLocalNetworkPermission: fde8536fbef1f4c5fd2c0e39fbb0958cdfc54eda
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
